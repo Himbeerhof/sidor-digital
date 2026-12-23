@@ -241,3 +241,4 @@ footer a{color:var(--ink)}
 .bridge .codes{letter-spacing:.08em}
 td.price small{display:block;font-family:var(--mono);font-size:12px}
 .idea .price small{color:var(--muted);font-size:12px;margin-left:6px}
+.wrap.hero{padding-left:clamp(16px,4vw,40px);padding-right:clamp(16px,4vw,40px)}
